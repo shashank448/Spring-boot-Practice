@@ -11,6 +11,9 @@
         <!-- (Optional) Explicit entity classes -->
         <class>com.example.SpringBootConceptsPractice.Hibernate.UnderstandingPersistenceUnit.MyAccount</class>
         <class>com.example.SpringBootConceptsPractice.Hibernate.RowTransformationExample.Account</class>
+        <class>com.example.SpringBootConceptsPractice.Hibernate.ColumnTransformers.FoodItem</class>
+        <class>com.example.SpringBootConceptsPractice.Hibernate.EnumUsage.Vehicle</class>
+        <class>com.example.SpringBootConceptsPractice.Hibernate.EmbeddedAndAttributeOverride.Employee</class>
 
         <!-- <class>com.example.entities.YourEntity</class> -->
 
